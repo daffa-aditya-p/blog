@@ -1,0 +1,21 @@
+My Experience at Build With AI x JuaraVibeCoding
+
+Orientation
+
+On Saturday, May 30, 2026, my friends and I went to BINUS University, Alam Sutera, to attend the Build With AI x JuaraVibeCoding: Breaking Limits, Building Impact – Hackathon & Info Session. We were excited because we wanted to learn more about artificial intelligence, meet other technology enthusiasts, and gain new experiences.
+
+Events
+
+Early in the morning, we traveled to the venue by train. To get there, we had to take three different trains and transfer at several stations. After a long journey, we finally arrived at the campus at around 8:50 a.m., just before the event started.
+
+During the event, we attended several interesting sessions about Google's AI technologies. We learned about Gemini Flash, Gemini Pro, Antigravity IDE, AI SDKs, and how to write effective prompts for AI models. The speakers also shared practical knowledge about artificial intelligence and how these technologies can be used to build real-world applications.
+
+One of the most memorable moments was when I had the opportunity to ask a question during the discussion session. I asked:
+
+"Many LLMs are trained using limited internet data. Do you think future AI problems are more likely to stem from limited quality data or limited architecture?"
+
+I was happy because I could directly discuss an AI topic that I am interested in. After the learning sessions, my friends and I participated in the mini hackathon. We worked together to complete the challenge and applied what we had learned during the event.
+
+Reorientation
+
+Although my team did not win the hackathon, I still enjoyed the entire experience. I learned many new things about artificial intelligence, improved my understanding of prompt engineering and Google's AI technologies, and had the opportunity to meet people who share the same interest in technology. It was a valuable experience that motivated me to continue learning and developing my AI skills in the future.
